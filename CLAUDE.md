@@ -6,13 +6,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Personal website for frankbuckley.com — static site with blog and biography. Built with Astro 7, deployed to GitHub Pages via `.github/workflows/deploy.yml` (targets Node 26).
+Personal website for frankbuckley.com — static site with blog and biography. Built with Astro 7, deployed to GitHub Pages via `.github/workflows/deploy.yml` (uses Node from `.node-version`).
 
 ## Commands
 
-- `npm run dev` — local dev server
-- `npm run build` — production build to `dist/`
-- `npm run preview` — preview the production build
+Select Node with `fnm install` and `fnm use` from the repository root. Install the locked dependencies with `pnpm install --frozen-lockfile`.
+
+- `pnpm dev` — local dev server
+- `pnpm build` — production build to `dist/`
+- `pnpm preview` — preview the production build
 
 No tests, no linter. Type checking is via Astro's `strict` TypeScript preset.
 

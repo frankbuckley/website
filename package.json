@@ -14,7 +14,8 @@
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1"
   },
-  "overrides": {
-    "fast-xml-parser": "^5.5.8"
+  "packageManager": "pnpm@12.24.0",
+  "engines": {
+    "node": ">=26"
   }
 }
